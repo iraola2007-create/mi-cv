@@ -1,54 +1,301 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi CV — Plantilla</title>
-  <link rel="stylesheet" href="style/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oihan Hernaz Iraola | Ingeniería Informática</title>
+    <link rel="stylesheet" href="style/style.css">
 </head>
+
 <body>
-  <main class="cv">
-    <header class="cv-header">
-      <img
-        class="cv-photo"
-        src="img/profile.jpg"
-        alt="Foto de perfil"
-        width="140"
-        height="140"
-      >
-      <div class="cv-intro">
-        <h1>Oihan Hernaz Iraola</h1>
-        <p class="cv-role">Estudiante de Ingeniería Informática · UPNA</p>
-        <p class="cv-bio">
-          Estudiante de segundo curso de el grado de ingenieria informatica en la Universidad
-          Publica de Navarra. Maravillado por las nuevas tecnologias, interesado en el desarrollo web
-          y formado por y para trabajar en equipo. 
-          Sociable, inteligente, perspicaz, formado, son palabras que me definen como soy en el entorno laboral.
-        </p>
-        <p class="cv-email">
-          <a class="btn-contact" href="mailto:hernaz.183827@e.unavarra.es">Contáctame</a>
-        </p>
-      </div>
-    </header>
 
-    <section class="cv-section">
-      <h2>Formación</h2>
-      <ul>
-        <li>
-          <strong>Grado en Ingeniería Informática</strong> Universidad Pública
-          de Navarra (UPNA)
-        </li>
-      </ul>
-    </section>
+    <main class="cv">
 
-    <section class="cv-section">
-      <h2>Habilidades</h2>
-      <ul>
-        <li>HTML y CSS</li>
-        <li>Git (control de versiones)</li>
-        <li>Programación (añade las tuyas)</li>
-      </ul>
-    </section>
-  </main>
+        <header class="cv-header">
+
+            <img src="img/profile.jpg" alt="Foto de perfil"
+                 class="profile">
+
+            <div>
+                <h1>Oihan Hernaz Iraola</h1>
+                <h2>Estudiante de Ingeniería Informática</h2>
+
+                <p class="subtitle">
+                    Universidad Pública de Navarra (UPNA)
+                </p>
+
+                <p class="email">TU_CORREO@e.unavarra.es</p>
+
+                <div class="buttons">
+                    <a class="btn-contact"
+                       href="mailto:TU_CORREO@e.unavarra.es">
+                        Contáctame
+                    </a>
+
+                    <button class="btn-secondary"
+                            onclick="window.print()">
+                        Guardar CV (PDF)
+                    </button>
+                </div>
+            </div>
+
+        </header>
+
+        <section>
+            <h2>Sobre mí</h2>
+
+            <p>
+                Estudiante de segundo curso de Ingeniería Informática
+                en la Universidad Pública de Navarra, interesado en
+                el desarrollo de software, la tecnología y la resolución
+                de problemas mediante la programación.
+            </p>
+
+            <p>
+                Me considero una persona sociable, proactiva, analítica
+                y resolutiva, con facilidad para aprender y adaptarme
+                a nuevos entornos. Disfruto trabajando en equipo,
+                afrontando nuevos retos y buscando soluciones eficientes
+                a los problemas.
+            </p>
+
+            <p>
+                Cuento con experiencia en el sector industrial y tengo
+                como objetivo seguir creciendo tanto personal como
+                profesionalmente, aplicando mis conocimientos informáticos
+                en un entorno laboral real.
+            </p>
+        </section>
+
+        <section>
+            <h2>Formación académica</h2>
+
+            <article class="card">
+                <span class="date">2025 - Actualidad</span>
+
+                <h3>Grado en Ingeniería Informática</h3>
+
+                <h4>Universidad Pública de Navarra</h4>
+
+                <p>
+                    Segundo curso. Formación en programación,
+                    algoritmia, estructuras de datos, bases de datos,
+                    sistemas operativos e ingeniería del software.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Experiencia laboral</h2>
+
+            <article class="card">
+
+                <h3>Peón industrial</h3>
+                <h4>Sector industrial y manufacturero</h4>
+
+                <p>
+                    Experiencia laboral en un entorno de producción
+                    industrial, desarrollando tareas propias de un
+                    operario de fábrica.
+                </p>
+
+                <div class="skills">
+                    <span>Trabajo en equipo</span>
+                    <span>Responsabilidad</span>
+                    <span>Disciplina</span>
+                    <span>Adaptabilidad</span>
+                    <span>Organización</span>
+                </div>
+
+            </article>
+        </section>
+
+        <section>
+            <h2>Proyectos académicos</h2>
+
+            <article class="card">
+                <span class="date">En desarrollo</span>
+
+                <h3>Clasificador de viviendas mediante K-NN</h3>
+
+                <p>
+                    Desarrollo en equipo de un modelo de clasificación
+                    de viviendas de Barcelona según sus características,
+                    mediante el algoritmo K-Nearest Neighbors.
+                    Procesamiento de datos, normalización y evaluación
+                    del rendimiento del algoritmo.
+                </p>
+
+                <div class="skills">
+                    <span>C</span>
+                    <span>Algoritmia</span>
+                    <span>Machine Learning</span>
+                    <span>GitHub</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Implementación de estructuras de datos</h3>
+
+                <p>
+                    Desarrollo de estructuras de datos dinámicas,
+                    incluyendo pilas, colas, árboles binarios de
+                    búsqueda y montículos. Gestión de memoria
+                    y programación modular.
+                </p>
+
+                <div class="skills">
+                    <span>C</span>
+                    <span>Punteros</span>
+                    <span>Memoria dinámica</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Desarrollo de aplicaciones web</h3>
+
+                <p>
+                    Diseño y desarrollo de aplicaciones web en
+                    prácticas de Ingeniería del Software, trabajando
+                    con requisitos, historias de usuario, diseño
+                    arquitectónico y control de versiones.
+                </p>
+
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Git</span>
+                    <span>Markdown</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Diseño y gestión de bases de datos</h3>
+
+                <p>
+                    Creación de bases de datos relacionales,
+                    definición de restricciones, consultas SQL
+                    y gestión de la integridad de los datos.
+                </p>
+
+                <div class="skills">
+                    <span>SQL</span>
+                    <span>Oracle</span>
+                    <span>Modelo relacional</span>
+                </div>
+            </article>
+        </section>
+
+        <section>
+            <h2>Conocimientos técnicos</h2>
+
+            <div class="technical-grid">
+
+                <div class="card">
+                    <h3>Programación</h3>
+
+                    <div class="skills">
+                        <span>C</span>
+                        <span>Python (básico)</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Herramientas</h3>
+
+                    <div class="skills">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Visual Studio Code</span>
+                        <span>Oracle</span>
+                        <span>Linux</span>
+                        <span>Windows</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Fundamentos informáticos</h3>
+
+                    <div class="skills">
+                        <span>Algoritmia</span>
+                        <span>Estructuras de datos</span>
+                        <span>Bases de datos</span>
+                        <span>Sistemas operativos</span>
+                        <span>Programación modular</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Ingeniería del Software</h3>
+
+                    <div class="skills">
+                        <span>Análisis de requisitos</span>
+                        <span>UML</span>
+                        <span>Casos de uso</span>
+                        <span>Testing</span>
+                        <span>Documentación</span>
+                        <span>Control de versiones</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Habilidades personales</h2>
+
+            <div class="technical-grid">
+
+                <div class="card">
+                    <h3>Comunicación y trabajo en equipo</h3>
+
+                    <p>
+                        Persona sociable, comunicativa y colaborativa,
+                        con facilidad para integrarme en equipos
+                        de trabajo.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Pensamiento analítico</h3>
+
+                    <p>
+                        Capacidad para analizar problemas, identificar
+                        alternativas y buscar soluciones eficientes.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Aprendizaje y adaptabilidad</h3>
+
+                    <p>
+                        Curiosidad intelectual, iniciativa y motivación
+                        por adquirir nuevos conocimientos y afrontar
+                        nuevos retos.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Responsabilidad y compromiso</h3>
+
+                    <p>
+                        Actitud responsable, constante y comprometida
+                        con el cumplimiento de los objetivos.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            Oihan Hernaz Iraola | Ingeniería Informática
+        </footer>
+
+    </main>
+
 </body>
 </html>
